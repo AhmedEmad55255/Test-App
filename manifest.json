@@ -1,6 +1,6 @@
 {
-  "name": "Stock & Sellout",
-  "short_name": "Stock & Sellout",
+  "name": "Test App - Stock & Sellout",
+  "short_name": "Test App",
   "description": "نظام إدارة المبيعات والمخزون",
   "start_url": "./index.html",
   "scope": "./",
